@@ -22,7 +22,6 @@ HISTFILESIZE=200000000
 HISTTIMEFORMAT="%F %T "
 
 export VIMINIT="source $FIELD_ROOT/vimrc"
-alias vim="vim -u $FIELD_ROOT/vimrc"
 
 if [ "$TERM" = "linux" ]; then
   echo -en "\e]P03B4252"
