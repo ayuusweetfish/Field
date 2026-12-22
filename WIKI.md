@@ -84,6 +84,16 @@ Ctrl-Space to enable IME. Note that this conflicts with Fcitx's default IME togg
 
 FbTerm intercepts Ctrl-Alt-F\<n\> VT switch hotkeys. Either use Alt/Meta-Left/Right instead, or use Ctrl-Alt-E to exit FbTerm.
 
+### kmscon
+
+Use `kmscon.conf` for the font and the palette.
+
+```
+sudo ln -sf ~/field/kmscon.conf /etc/kmscon/kmscon.conf
+# Restart kmscon on VT
+sudo systemctl restart kmsconvt@tty<N>
+```
+
 ### Termux
 
 This setup works with Alpine under Termux. Use `ATTACH_TMUX=1 /bin/bash --login` (instead of the original `/bin/sh --login`) to log in. Write `. ~/.bashrc` in `.bash_profile`, or add `--init-file /home/.bashrc` to the log in shell parameters.
