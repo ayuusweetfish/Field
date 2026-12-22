@@ -16,6 +16,7 @@ autocmd BufReadPost *
   \ if search("^\t", "nw") | setlocal softtabstop=4 shiftwidth=4 noexpandtab | endif
 :set ruler
 :set formatoptions+=m
+:set nohlsearch
 :set ttimeoutlen=10
 if !isdirectory('/tmp/vim/swap')
   call mkdir('/tmp/vim/swap', 'p')
