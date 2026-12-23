@@ -23,3 +23,4 @@ if !isdirectory('/tmp/vim/swap')
 endif
 :set directory^=/tmp/vim/swap//
 :set viminfo=""
+:filetype plugin off
