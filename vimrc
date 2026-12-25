@@ -17,6 +17,7 @@ autocmd BufReadPost *
 :set ruler
 :set formatoptions+=m
 :set noincsearch nohlsearch
+:set scrolloff=0
 :set ttimeoutlen=10
 if !isdirectory('/tmp/vim/swap')
   call mkdir('/tmp/vim/swap', 'p')
